@@ -12,35 +12,45 @@
         <div class="brand-mark">WG</div>
         <div>
           <strong>Wolf Gym CRM</strong>
-          <span>Gestion operativa</span>
+          <span>Recepcion inteligente</span>
         </div>
       </div>
 
       <div class="operator">
-        <span>Staff</span>
+        <span>Turno activo</span>
         <strong>Recepcion</strong>
+        <small>WhatsApp + Neon</small>
       </div>
 
       <nav class="nav" aria-label="Secciones">
-        <button class="nav-item active" data-view="dashboard">Panel</button>
-        <button class="nav-item" data-view="clientes">Clientes</button>
-        <button class="nav-item" data-view="vencimientos">Vencimientos</button>
-        <button class="nav-item" data-view="pagos">Pagos</button>
-        <button class="nav-item" data-view="clases">Clases de prueba</button>
-        <button class="nav-item" data-view="leads">Leads</button>
-        <button class="nav-item" data-view="actividad">Actividad</button>
+        <button class="nav-item active" data-view="dashboard"><span>PN</span>Panel</button>
+        <button class="nav-item" data-view="clientes"><span>CL</span>Clientes</button>
+        <button class="nav-item" data-view="vencimientos"><span>VC</span>Vencimientos</button>
+        <button class="nav-item" data-view="pagos"><span>PG</span>Pagos</button>
+        <button class="nav-item" data-view="clases"><span>CP</span>Clases de prueba</button>
+        <button class="nav-item" data-view="leads"><span>LD</span>Leads</button>
+        <button class="nav-item" data-view="actividad"><span>AC</span>Actividad</button>
       </nav>
 
-      <button class="ghost-button" id="refreshAll">Actualizar</button>
+      <div class="sidebar-footer">
+        <span>Sistema</span>
+        <strong>Conectado</strong>
+        <button class="ghost-button" id="refreshAll">Actualizar datos</button>
+      </div>
     </aside>
 
     <main class="main">
       <header class="topbar">
-        <div>
+        <div class="title-block">
+          <span class="section-kicker">Centro operativo</span>
           <h1 id="pageTitle">Panel</h1>
           <p id="pageSubtitle">Resumen operativo del gimnasio</p>
         </div>
         <div class="topbar-actions">
+          <div class="live-pill">
+            <span></span>
+            En vivo
+          </div>
           <label class="search">
             <span>Buscar</span>
             <input id="globalSearch" placeholder="Nombre, telefono o # cliente" />
@@ -50,6 +60,21 @@
       </header>
 
       <section id="dashboardView" class="view active">
+        <section class="command-bar">
+          <div>
+            <span>Prioridad del dia</span>
+            <strong>Pagos, vencimientos y clases</strong>
+          </div>
+          <div>
+            <span>Operacion</span>
+            <strong>Atencion por WhatsApp</strong>
+          </div>
+          <div>
+            <span>Fuente de datos</span>
+            <strong>Neon CRM</strong>
+          </div>
+        </section>
+
         <section class="kpi-grid" id="kpiGrid"></section>
         <section class="alert-strip" id="alertStrip"></section>
 

@@ -92,20 +92,21 @@ const loadDashboard = async () => {
   ]);
 
   const cards = [
-    ['Clientes activos', kpis.clientes_activos],
-    ['Vencen hoy', kpis.vencen_hoy],
-    ['Vencen 48 hs', kpis.vencen_48h],
-    ['Vencidos', kpis.vencidos],
-    ['Comprobantes', kpis.comprobantes_pendientes],
-    ['Clases prueba', kpis.clases_prueba_pendientes],
-    ['Requieren humano', kpis.requieren_humano],
-    ['Ingresos mes', money(kpis.ingresos_confirmados_mes)]
+    ['Clientes activos', kpis.clientes_activos, 'members', 'Socios entrenando'],
+    ['Vencen hoy', kpis.vencen_hoy, 'today', 'Cobrar o recordar'],
+    ['Vencen 48 hs', kpis.vencen_48h, 'warning', 'Seguimiento cercano'],
+    ['Vencidos', kpis.vencidos, 'danger', 'Recuperacion'],
+    ['Comprobantes', kpis.comprobantes_pendientes, 'payments', 'Revision pendiente'],
+    ['Clases prueba', kpis.clases_prueba_pendientes, 'classes', 'Agenda comercial'],
+    ['Requieren humano', kpis.requieren_humano, 'human', 'Derivaciones'],
+    ['Ingresos mes', money(kpis.ingresos_confirmados_mes), 'income', 'Pagos confirmados']
   ];
 
-  $('#kpiGrid').innerHTML = cards.map(([label, value]) => `
-    <article class="kpi">
+  $('#kpiGrid').innerHTML = cards.map(([label, value, kind, hint]) => `
+    <article class="kpi ${kind}">
       <span>${label}</span>
       <strong>${esc(value)}</strong>
+      <small>${hint}</small>
     </article>
   `).join('');
 
