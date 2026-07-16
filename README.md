@@ -38,7 +38,7 @@ CRM_NOTIFY_WEBHOOK_URL=https://TU-N8N/webhook/crm-gimnasio-notificaciones
 CRM_NOTIFY_SECRET=cambiar_este_secreto
 ```
 
-`ADMIN_PASSWORD` es opcional. Si lo dejas vacio, la app no pide login. Para nube conviene completarlo siempre.
+`ADMIN_PASSWORD` es opcional solo para pruebas locales. En Coolify debe estar configurado siempre; si queda vacio, la app no pide login.
 
 `PLAN_PRICES_JSON` permite que el CRM complete el monto de un pago cuando el comprobante llega sin monto pero el cliente ya tenia un plan elegido o una membresia asociada.
 
